@@ -95,6 +95,8 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 
 - ![TST](https://img.shields.io/badge/-TST-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Jiayin Luo, Jintao Chen, Fan Wang, and Jianwei Yin. [Maximizing Overall Service Profit: Multi-Edge Service Pricing as a Stochastic Game Model](https://ieeexplore.ieee.org/document/10566008?denied=). IEEE Internet of Things Journal, 2024. **\[中科院一区期刊\]**
 
+- ![ACM TKDD](https://img.shields.io/badge/-ACM%20TKDD-003399?style=flat-square) Song Yang, Guobing Zou*, **Shengye Pang\***, Pengtao Li, Yanglan Gan, andBofeng Zhang. [Multi-level Collaborative Relation Graphs Enhanced LLM for Web Service Recommendation](). ACM Transactions on Knowledge Discovery from Data, 2026. **\[CCF-B类期刊\]**
+
 - ![IEEE IOTJ](https://img.shields.io/badge/-IEEE%20IOTJ-003399?style=flat-square) Guobing Zou, Shuyi Yu, Song Yang, **Shengye Pang\***, Yanglan Gan, and Bofeng Zhang. [Spatio-Temporal Edge Data Caching under Dynamic QoS Expectations and Fluctuating Server Loads]( ). Tsinghua Science and Technology, 2026. **\[中科院一区期刊\]**
 
 - ![ACM TOSN](https://img.shields.io/badge/-ACM%20TOSN-003399?style=flat-square) **Shengye Pang**, Jiayin Luo, Xinkui Zhao*, Jintao Chen, Fan Wang, and Jianwei Yin. [DTSSN: A Distributed Trustworthy Sensor Service Network Architecture for Smart City](https://dl.acm.org/doi/abs/10.1145/3649893). ACM Transactions on Sensor Networks, 2024. **\[CCF-B类期刊\]**
