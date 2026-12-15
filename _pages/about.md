@@ -161,6 +161,7 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 
 # 🎖 Honors and Awards
 
+- IEEE ComSoc CSM 智能多媒体流传输技术竞赛银奖(2026)
 - 上海市计算机学会协同与信息服务专委会青年新星奖(2025)
 - 上海市信息学会优秀博士学位论文奖(2025)
 - CCF中国服务计算创新大赛一等奖(2023)
