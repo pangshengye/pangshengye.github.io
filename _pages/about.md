@@ -26,6 +26,8 @@ For students who are interested in joining our research group as a Master’s st
 
  **The quotas for Master's degree admissions for 2026 have been filled. (2026级硕士生名额已用完，欢迎27级推免同学联系)**
 
+Please note that I am currently not accepting graduate applications from international students.
+
 <span class='anchor' id='news'></span>
 
 <!-- hitwebcounter Code START -->
@@ -36,6 +38,7 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🎉🎉 Our team has won the Silver Award in the 2026 IEEE ComSoc CSM Intelligent Multimedia Streaming Technology Competition.
 - *2026.12*: &nbsp;🎉🎉 A corresponding-author regular paper has been accepted by **AAAI 2027**.
 - *2026.10*: &nbsp;🎉🎉 A corresponding-author regular paper has been accepted by **ACM TKDD**.
 - *2026.08*: &nbsp;🎉🎉 获批国家自然基金青年C类项目.
