@@ -85,7 +85,7 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 
 ## Selected Papers (First-author & Corresponding-author)
 
-- ![AAAI](https://img.shields.io/badge/-AAAI-003399?style=flat-square) Guobing Zou, Yang Zi, Song Yang, Shengxiang Hu, **Shengye Pang***, Yanglan Gan*, and Bofeng Zhang . [OSNAR: Order-Sensitive and Noise-Adaptive Frequency Modeling for Sequential Recommendation](). Proceedings of the AAAI Conference on Artificial Intelligence, 2026. **\[CCF-A类会议\]**
+- ![AAAI](https://img.shields.io/badge/-AAAI-003399?style=flat-square) Guobing Zou, Yang Zi, Song Yang, Shengxiang Hu, **Shengye Pang\***, Yanglan Gan\*, and Bofeng Zhang . [OSNAR: Order-Sensitive and Noise-Adaptive Frequency Modeling for Sequential Recommendation](). Proceedings of the AAAI Conference on Artificial Intelligence, 2026. **\[CCF-A类会议\]**
 
 - ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) **Shengye Pang**, Yihang Zhang, Song Yang, Yixin Chen, Yanglan Gan, Shuiguang Deng, and Guobing Zou* . [Leveraging Co-occurrence Bias in Web API Recommendation via Causality-Inspired Context-Adjusted Graph Learning](https://ieeexplore.ieee.org/abstract/document/11592683). IEEE Transactions on Services Computing, 2026. **\[CCF-A类期刊\]**
 
