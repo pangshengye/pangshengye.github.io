@@ -85,11 +85,13 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 
 ## Selected Papers (First-author & Corresponding-author)
 
+- ![AAAI](https://img.shields.io/badge/-AAAI-003399?style=flat-square) Guobing Zou, Yang Zi, Song Yang, Shengxiang Hu, **Shengye Pang***, Yanglan Gan*, and Bofeng Zhang . [OSNAR: Order-Sensitive and Noise-Adaptive Frequency Modeling for Sequential Recommendation](). Proceedings of the AAAI Conference on Artificial Intelligence, 2026. **\[CCF-A类会议\]**
+
 - ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) **Shengye Pang**, Yihang Zhang, Song Yang, Yixin Chen, Yanglan Gan, Shuiguang Deng, and Guobing Zou* . [Leveraging Co-occurrence Bias in Web API Recommendation via Causality-Inspired Context-Adjusted Graph Learning](https://ieeexplore.ieee.org/abstract/document/11592683). IEEE Transactions on Services Computing, 2026. **\[CCF-A类期刊\]**
 
 - ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Shuyi Yu, Jintao Chen, Shuiguang Deng, and Jianwei Yin. [TrustPay: A Dual-Layer Blockchain-based Framework for Trusted Service Transaction](https://ieeexplore.ieee.org/abstract/document/10857412). IEEE Transactions on Services Computing, 2025. **\[CCF-A类期刊\]**
 
-- ![IJCAI](https://img.shields.io/badge/-IJCAI-003399?style=flat-square) **Shengye Pang**, Xiangyu Ji, Jungang Yang, Song Yang, Guobing Zou. [Mask-Guided Hybrid Triggers for Robust Clean-Label Backdoor Attacks](). International Joint Conference on Artificial Intelligence, 2026. **\[CCF-A类会议\]**
+- ![IJCAI](https://img.shields.io/badge/-IJCAI-003399?style=flat-square) **Shengye Pang**, Xiangyu Ji, Jungang Yang, Song Yang, Guobing Zou. [Mask-Guided Hybrid Triggers for Robust Clean-Label Backdoor Attacks](https://ijcai.org/proceedings/2026/0080.pdf). International Joint Conference on Artificial Intelligence, 2026. **\[CCF-A类会议\]**
 
 - ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) Song Yang, Guobing Zou*, Shengxiang Hu, **Shengye Pang\***, Yanglan Gan, Bofeng Zhang, and Yixin Chen. [LMSR: LLM-enhanced Multi-perspective Service Feature Learning for Web API Recommendation.](https://ieeexplore.ieee.org/abstract/document/11553454) IEEE Transactions on Services Computing, 2026. **\[CCF-A类期刊\]**
 
@@ -99,9 +101,9 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 
 - ![TST](https://img.shields.io/badge/-TST-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Jiayin Luo, Jintao Chen, Fan Wang, and Jianwei Yin. [Maximizing Overall Service Profit: Multi-Edge Service Pricing as a Stochastic Game Model](https://ieeexplore.ieee.org/document/10566008?denied=). Tsinghua Science and Technology, 2024. **\[中科院一区期刊\]**
 
-- ![ACM TKDD](https://img.shields.io/badge/-ACM%20TKDD-003399?style=flat-square) Song Yang, Guobing Zou*, **Shengye Pang\***, Pengtao Li, Yanglan Gan, andBofeng Zhang. [Multi-level Collaborative Relation Graphs Enhanced LLM for Web Service Recommendation](). ACM Transactions on Knowledge Discovery from Data, 2026. **\[CCF-B类期刊\]**
+- ![ACM TKDD](https://img.shields.io/badge/-ACM%20TKDD-003399?style=flat-square) Song Yang, Guobing Zou*, **Shengye Pang\***, Pengtao Li, Yanglan Gan, andBofeng Zhang. [Multi-level Collaborative Relation Graphs Enhanced LLM for Web Service Recommendation](https://dl.acm.org/doi/abs/10.1145/3862764). ACM Transactions on Knowledge Discovery from Data, 2026. **\[CCF-B类期刊\]**
 
-- ![IEEE IOTJ](https://img.shields.io/badge/-IEEE%20IOTJ-003399?style=flat-square) Guobing Zou, Shuyi Yu, Song Yang, **Shengye Pang\***, Yanglan Gan, and Bofeng Zhang. [Spatio-Temporal Edge Data Caching under Dynamic QoS Expectations and Fluctuating Server Loads]( ). Tsinghua Science and Technology, 2026. **\[中科院一区期刊\]**
+- ![IEEE IOTJ](https://img.shields.io/badge/-IEEE%20IOTJ-003399?style=flat-square) Guobing Zou, Shuyi Yu, Song Yang, **Shengye Pang\***, Yanglan Gan, and Bofeng Zhang. [Spatio-Temporal Edge Data Caching under Dynamic QoS Expectations and Fluctuating Server Loads](https://ieeexplore.ieee.org/abstract/document/11676114). IEEE Internet of Things Journal, 2026. **\[中科院一区期刊\]**
 
 - ![ACM TOSN](https://img.shields.io/badge/-ACM%20TOSN-003399?style=flat-square) **Shengye Pang**, Jiayin Luo, Xinkui Zhao*, Jintao Chen, Fan Wang, and Jianwei Yin. [DTSSN: A Distributed Trustworthy Sensor Service Network Architecture for Smart City](https://dl.acm.org/doi/abs/10.1145/3649893). ACM Transactions on Sensor Networks, 2024. **\[CCF-B类期刊\]**
 
@@ -113,12 +115,6 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 
 - ![ICSS](https://img.shields.io/badge/-ICSS-003399?style=flat-square) **Shengye Pang**, Jianwei Yin*, Bangpeng Zheng, Tao Zheng and Qunxi Tian. [Reference Service Process: A Normalized Cross-Over Service Collaboration Paradigm](https://ieeexplore.ieee.org/abstract/document/9283719). International Conference on Service Science, 2020. **\[CCF-C类会议, Best Student Paper\]**
 
-- ![ICIC](https://img.shields.io/badge/-ICIC-003399?style=flat-square) Guobing Zou, Yile Wang, Song Yang, __Shengye Pang*__, Yanglan Gan, and Bofeng Zhang. [Mobility-Aware Edge Service Scheduling with Request Heterogeneity and Server Load Balancing](https://link.springer.com/chapter/10.1007/978-981-95-0017-8_40). International Conference on Intelligent Computing, 2025. **\[CCF-C类会议\]**.
-
-
-- ![IJWSR](https://img.shields.io/badge/-IJWSR-003399?style=flat-square) **Shengye Pang**, Guobing Zou*, Yanglan Gan, Sen Niu, and Bofeng Zhang. [Augmenting Labeled Probabilistic Topic Model for Web Service Classification](https://www.igi-global.com/article/augmenting-labeled-probabilistic-topic-model-for-web-service-classification/220391). International Journal of Web Services Research, 2019.  **\[SCI期刊\]**.
-
-- ![CollaborateCOM](https://img.shields.io/badge/-CollaborateCOM-003399?style=flat-square) Guobing Zou, __Shengye Pang*__, et. al. [Neighborhood-Based Uncertain QoS Prediction of Web Services via Matrix Factorization](https://link.springer.com/chapter/10.1007/978-3-030-12981-1_46). International Conference on Collaborative Computing: Networking, Applications and Worksharing, 2018. **\[CCF-C类会议\]**.
 
 
 ## Selected Books/Chapters
