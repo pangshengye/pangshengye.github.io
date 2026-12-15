@@ -97,7 +97,7 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 
 - ![ACM TAAS](https://img.shields.io/badge/-ACM%20TAAS-003399?style=flat-square) **Shengye Pang**, Yi Li, Zhen Qin, Xinkui Zhao*, Jintao Chen, Fan Wang, and Jianwei Yin. [Adaptive Scheduling of High-Availability Drone Swarms for Congestion Alleviation in CAVs](https://dl.acm.org/doi/abs/10.1145/3673905). ACM Transactions on Autonomous and Adaptive Systems, 2025. **\[CCF-B类期刊\]**
 
-- ![TST](https://img.shields.io/badge/-TST-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Jiayin Luo, Jintao Chen, Fan Wang, and Jianwei Yin. [Maximizing Overall Service Profit: Multi-Edge Service Pricing as a Stochastic Game Model](https://ieeexplore.ieee.org/document/10566008?denied=). IEEE Internet of Things Journal, 2024. **\[中科院一区期刊\]**
+- ![TST](https://img.shields.io/badge/-TST-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Jiayin Luo, Jintao Chen, Fan Wang, and Jianwei Yin. [Maximizing Overall Service Profit: Multi-Edge Service Pricing as a Stochastic Game Model](https://ieeexplore.ieee.org/document/10566008?denied=). Tsinghua Science and Technology, 2024. **\[中科院一区期刊\]**
 
 - ![ACM TKDD](https://img.shields.io/badge/-ACM%20TKDD-003399?style=flat-square) Song Yang, Guobing Zou*, **Shengye Pang\***, Pengtao Li, Yanglan Gan, andBofeng Zhang. [Multi-level Collaborative Relation Graphs Enhanced LLM for Web Service Recommendation](). ACM Transactions on Knowledge Discovery from Data, 2026. **\[CCF-B类期刊\]**
 
