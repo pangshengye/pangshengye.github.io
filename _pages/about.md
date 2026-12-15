@@ -89,31 +89,28 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 
 - ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) **Shengye Pang**, Yihang Zhang, Song Yang, Yixin Chen, Yanglan Gan, Shuiguang Deng, and Guobing Zou* . [Leveraging Co-occurrence Bias in Web API Recommendation via Causality-Inspired Context-Adjusted Graph Learning](https://ieeexplore.ieee.org/abstract/document/11592683). IEEE Transactions on Services Computing, 2026. **\[CCF-A类期刊\]**
 
-- ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Shuyi Yu, Jintao Chen, Shuiguang Deng, and Jianwei Yin. [TrustPay: A Dual-Layer Blockchain-based Framework for Trusted Service Transaction](https://ieeexplore.ieee.org/abstract/document/10857412). IEEE Transactions on Services Computing, 2025. **\[CCF-A类期刊\]**
-
 - ![IJCAI](https://img.shields.io/badge/-IJCAI-003399?style=flat-square) **Shengye Pang**, Xiangyu Ji, Jungang Yang, Song Yang, Guobing Zou. [Mask-Guided Hybrid Triggers for Robust Clean-Label Backdoor Attacks](https://ijcai.org/proceedings/2026/0080.pdf). International Joint Conference on Artificial Intelligence, 2026. **\[CCF-A类会议\]**
 
 - ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) Song Yang, Guobing Zou*, Shengxiang Hu, **Shengye Pang\***, Yanglan Gan, Bofeng Zhang, and Yixin Chen. [LMSR: LLM-enhanced Multi-perspective Service Feature Learning for Web API Recommendation.](https://ieeexplore.ieee.org/abstract/document/11553454) IEEE Transactions on Services Computing, 2026. **\[CCF-A类期刊\]**
 
-- ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) Jintao Chen, **Shengye Pang**, Meng Xi, Tiancheng Zhao, Shuiguang Deng, and Jianwei Yin. [Service Regulation Analysis Framework for Service Design Time: A Case Study of Internet Healthcare Service](https://ieeexplore.ieee.org/abstract/document/10660508). IEEE Transactions on Services Computing, 2024. **\[CCF-A类期刊\]**
-
-- ![ACM TAAS](https://img.shields.io/badge/-ACM%20TAAS-003399?style=flat-square) **Shengye Pang**, Yi Li, Zhen Qin, Xinkui Zhao*, Jintao Chen, Fan Wang, and Jianwei Yin. [Adaptive Scheduling of High-Availability Drone Swarms for Congestion Alleviation in CAVs](https://dl.acm.org/doi/abs/10.1145/3673905). ACM Transactions on Autonomous and Adaptive Systems, 2025. **\[CCF-B类期刊\]**
-
-- ![TST](https://img.shields.io/badge/-TST-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Jiayin Luo, Jintao Chen, Fan Wang, and Jianwei Yin. [Maximizing Overall Service Profit: Multi-Edge Service Pricing as a Stochastic Game Model](https://ieeexplore.ieee.org/document/10566008?denied=). Tsinghua Science and Technology, 2024. **\[中科院一区期刊\]**
+- ![IEEE IOTJ](https://img.shields.io/badge/-IEEE%20IOTJ-003399?style=flat-square) Guobing Zou, Shuyi Yu, Song Yang, **Shengye Pang\***, Yanglan Gan, and Bofeng Zhang. [Spatio-Temporal Edge Data Caching under Dynamic QoS Expectations and Fluctuating Server Loads](https://ieeexplore.ieee.org/abstract/document/11676114). IEEE Internet of Things Journal, 2026. **\[中科院一区期刊\]**
 
 - ![ACM TKDD](https://img.shields.io/badge/-ACM%20TKDD-003399?style=flat-square) Song Yang, Guobing Zou*, **Shengye Pang\***, Pengtao Li, Yanglan Gan, andBofeng Zhang. [Multi-level Collaborative Relation Graphs Enhanced LLM for Web Service Recommendation](https://dl.acm.org/doi/abs/10.1145/3862764). ACM Transactions on Knowledge Discovery from Data, 2026. **\[CCF-B类期刊\]**
 
-- ![IEEE IOTJ](https://img.shields.io/badge/-IEEE%20IOTJ-003399?style=flat-square) Guobing Zou, Shuyi Yu, Song Yang, **Shengye Pang\***, Yanglan Gan, and Bofeng Zhang. [Spatio-Temporal Edge Data Caching under Dynamic QoS Expectations and Fluctuating Server Loads](https://ieeexplore.ieee.org/abstract/document/11676114). IEEE Internet of Things Journal, 2026. **\[中科院一区期刊\]**
+- ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Shuyi Yu, Jintao Chen, Shuiguang Deng, and Jianwei Yin. [TrustPay: A Dual-Layer Blockchain-based Framework for Trusted Service Transaction](https://ieeexplore.ieee.org/abstract/document/10857412). IEEE Transactions on Services Computing, 2025. **\[CCF-A类期刊\]**
 
-- ![ACM TOSN](https://img.shields.io/badge/-ACM%20TOSN-003399?style=flat-square) **Shengye Pang**, Jiayin Luo, Xinkui Zhao*, Jintao Chen, Fan Wang, and Jianwei Yin. [DTSSN: A Distributed Trustworthy Sensor Service Network Architecture for Smart City](https://dl.acm.org/doi/abs/10.1145/3649893). ACM Transactions on Sensor Networks, 2024. **\[CCF-B类期刊\]**
+- ![ACM TAAS](https://img.shields.io/badge/-ACM%20TAAS-003399?style=flat-square) **Shengye Pang**, Yi Li, Zhen Qin, Xinkui Zhao*, Jintao Chen, Fan Wang, and Jianwei Yin. [Adaptive Scheduling of High-Availability Drone Swarms for Congestion Alleviation in CAVs](https://dl.acm.org/doi/abs/10.1145/3673905). ACM Transactions on Autonomous and Adaptive Systems, 2025. **\[CCF-B类期刊\]**
 
 - ![IEEE ICWS](https://img.shields.io/badge/-IEEE%20ICWS-003399?style=flat-square) Guobing Zou, Mengjia Yang, Song Yang, **Shengye Pang\***, Sen Niu, Yanglan Gan*, and Bofeng Zhang. [POI-Based Edge Service Deployment With Topology-Aware Optimization](https://ieeexplore.ieee.org/abstract/document/11169669). IEEE International Conference on Web Services, 2025. **\[CCF-B类会议\]**
 
+- ![IEEE TSC](https://img.shields.io/badge/-IEEE%20TSC-003399?style=flat-square) Jintao Chen, **Shengye Pang**, Meng Xi, Tiancheng Zhao, Shuiguang Deng, and Jianwei Yin. [Service Regulation Analysis Framework for Service Design Time: A Case Study of Internet Healthcare Service](https://ieeexplore.ieee.org/abstract/document/10660508). IEEE Transactions on Services Computing, 2024. **\[CCF-A类期刊\]**
+
+- ![TST](https://img.shields.io/badge/-TST-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Jiayin Luo, Jintao Chen, Fan Wang, and Jianwei Yin. [Maximizing Overall Service Profit: Multi-Edge Service Pricing as a Stochastic Game Model](https://ieeexplore.ieee.org/document/10566008?denied=). Tsinghua Science and Technology, 2024. **\[中科院一区期刊\]**
+
+- ![ACM TOSN](https://img.shields.io/badge/-ACM%20TOSN-003399?style=flat-square) **Shengye Pang**, Jiayin Luo, Xinkui Zhao*, Jintao Chen, Fan Wang, and Jianwei Yin. [DTSSN: A Distributed Trustworthy Sensor Service Network Architecture for Smart City](https://dl.acm.org/doi/abs/10.1145/3649893). ACM Transactions on Sensor Networks, 2024. **\[CCF-B类期刊\]**
+
 -  ![IEEE ICWS](https://img.shields.io/badge/-IEEE%20ICWS-003399?style=flat-square) **Shengye Pang**, Xinkui Zhao*, Jiayin Luo, Xiaolin Zheng, and Jianwei Yin. [Incentive-Driven Pricing Game for Multi-edge Service Providers Towards Optimal Profits](https://ieeexplore.ieee.org/abstract/document/10248294). IEEE International Conference on Web Services, 2023. **\[CCF-B类会议\]**
 
--  ![IEEE SSE](https://img.shields.io/badge/-IEEE%20SSE-003399?style=flat-square) Guobing Zou, Fei Zhao, Shengxiang Hu, Song Yang, **Shengye Pang\***, Yanglan Gan*, Bofeng Zhang. [ST-DGL: Spatio-Temporal Dynamic Graph Learning for Mobile Edge QoS Prediction.]() IEEE International Conference on Software Services Engineering, 2026. **\[CCF-C类会议, Best Paper\]**
-
-- ![ICSS](https://img.shields.io/badge/-ICSS-003399?style=flat-square) **Shengye Pang**, Jianwei Yin*, Bangpeng Zheng, Tao Zheng and Qunxi Tian. [Reference Service Process: A Normalized Cross-Over Service Collaboration Paradigm](https://ieeexplore.ieee.org/abstract/document/9283719). International Conference on Service Science, 2020. **\[CCF-C类会议, Best Student Paper\]**
 
 
 
