@@ -39,7 +39,7 @@ You are visitor number <img src="https://hitwebcounter.com/counter/counter.php?p
 # 🔥 News
 
 - *2026.12*: &nbsp;🎉🎉 Our team has won the Silver Award in the 2026 IEEE ComSoc CSM Intelligent Multimedia Streaming Technology Competition.
-- *2026.12*: &nbsp;🎉🎉 A corresponding-author regular paper has been accepted by **AAAI 2027**.
+- *2026.12*: &nbsp;🎉🎉 A corresponding-author regular paper has been accepted by **AAAI 2027 Oral**.
 - *2026.10*: &nbsp;🎉🎉 A corresponding-author regular paper has been accepted by **ACM TKDD**.
 - *2026.08*: &nbsp;🎉🎉 获批国家自然基金青年C类项目.
 - *2026.08*: &nbsp;🎉🎉 A corresponding-author regular paper has been accepted by **IEEE IOTJ**.
